@@ -1,0 +1,19 @@
+{
+  "name": "Roberto Brandão Contador · Área do cliente",
+  "short_name": "RB Contador",
+  "description": "Guias, documentos, vencimentos, receitas e despesas.",
+  "lang": "pt-BR",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#12182C",
+  "theme_color": "#12182C",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [{ "name": "Lançar receita ou despesa", "short_name": "Caixa", "url": "./#caixa", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }]
+}
