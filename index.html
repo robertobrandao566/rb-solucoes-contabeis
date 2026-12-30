@@ -3,488 +3,267 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Roberto Brandão Contador</title>
-<meta name="claude:search" content="Site de Roberto Brandão, contador em Fortaleza (RB Soluções Contábeis), para autônomos, profissionais liberais e MEI. Mostra serviços, planos para MEI, próximos vencimentos, dúvidas e um formulário que abre o WhatsApp. Visual azul-marinho e cobre.">
-<meta name="description" content="Roberto Brandão, contador em Fortaleza. Contabilidade digital e consultiva para autônomos, profissionais liberais, MEI e pequenas empresas do Simples Nacional.">
-<meta name="theme-color" content="#071838">
+<title>Roberto Brandão Contador em Fortaleza | Contabilidade digital para autônomos e MEI</title>
+<meta name="claude:search" content="Site de contabilidade digital de Roberto Brandão, contador em Fortaleza (RB Soluções Contábeis), para autônomos, profissionais liberais e MEI. Mostra atendimento online, passo a passo por situação, serviços, planos para MEI, vencimentos, dúvidas e contato pelo WhatsApp. Visual azul-marinho e cobre com foto do contador.">
+<meta name="description" content="Contabilidade digital com atendimento direto do contador. Abertura de CNPJ, MEI, Simples Nacional e folha de pagamento para autônomos e profissionais liberais em Fortaleza e online.">
+<meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://robertobrandao566.github.io/rb-solucoes-contabeis/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Roberto Brandão Contador">
-<meta property="og:title" content="Roberto Brandão Contador · RB Soluções Contábeis">
-<meta property="og:description" content="Contabilidade em Fortaleza para autônomos, profissionais liberais e MEI. Você fala direto comigo.">
+<meta property="og:title" content="Roberto Brandão Contador · Contabilidade digital">
+<meta property="og:description" content="Para autônomos, profissionais liberais e MEI, em Fortaleza e online. Você fala direto comigo.">
 <meta property="og:url" content="https://robertobrandao566.github.io/rb-solucoes-contabeis/">
-<meta property="og:image" content="https://robertobrandao566.github.io/rb-solucoes-contabeis/compartilhar.png?v=2">
+<meta property="og:image" content="https://robertobrandao566.github.io/rb-solucoes-contabeis/compartilhar.png?v=4">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="icon-180.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"AccountingService","name":"Roberto Brandão Contador","alternateName":"RB Soluções Contábeis","url":"https://robertobrandao566.github.io/rb-solucoes-contabeis/","telephone":"+55-85-98871-6021","areaServed":"BR","address":{"@type":"PostalAddress","addressLocality":"Fortaleza","addressRegion":"CE","addressCountry":"BR"},"sameAs":["https://www.instagram.com/robertocontador_/"]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&family=Playfair+Display:wght@700&display=swap">
+<link rel="preload" href="fontes/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fontes/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"AccountingService","name":"Roberto Brandão Contador","alternateName":"RB Soluções Contábeis","url":"https://robertobrandao566.github.io/rb-solucoes-contabeis/","image":"https://robertobrandao566.github.io/rb-solucoes-contabeis/compartilhar.png","telephone":"+55-85-98871-6021","areaServed":[{"@type":"City","name":"Fortaleza"},{"@type":"Country","name":"Brasil"}],"address":{"@type":"PostalAddress","addressLocality":"Fortaleza","addressRegion":"CE","addressCountry":"BR"},"sameAs":["https://www.instagram.com/robertocontador_/"]}</script>
 <style>
-/* Azul-marinho, cobre nos destaques e dourado fixo no monograma RB. */
-:root{
-  --marinho:#071838; --marinho-2:#10254F; --linha-esc:#2A3F6B;
-  --cobre:#D08A58; --cobre-claro:#E9AE80; --cobre-txt:#96572B; --cobre-suave:#F8EBE1;
-  --texto:#1B2740; --texto-2:#505E78; --claro-2:#C6D0E3; --linha:#DCE2ED; --fundo:#F3F5FA; --branco:#fff;
-  --t:"Montserrat","Segoe UI",system-ui,sans-serif; --f:"Inter","Segoe UI",system-ui,sans-serif;
-}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:90px;background:var(--branco)}
-body{margin:0;background:var(--branco);color:var(--texto);font:16.5px/1.65 var(--f);color-scheme:light;overflow-x:clip}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--marinho)}
-.wrap{max-width:1160px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-h1,h2,h3,h4{font-family:var(--t);font-weight:800;line-height:1.16;letter-spacing:-.015em;text-wrap:balance;margin:0;color:var(--marinho)}
-p{margin:0} a{color:inherit} svg{flex:none}
-:focus-visible{outline:3px solid var(--cobre);outline-offset:3px;border-radius:6px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;font:700 .97rem/1.2 var(--t);text-align:center;text-decoration:none;border:0;border-radius:8px;padding:13px 24px;background:var(--cobre);color:var(--marinho);transition:background .15s,color .15s}
-.btn:hover{background:var(--cobre-claro)}
-.btn svg{width:18px;height:18px}
-section.block{padding-block:88px}
-.alt{background:var(--fundo)}
-.head{display:grid;gap:14px;max-width:700px;margin-bottom:44px}
-.head.center{margin-inline:auto;text-align:center}
-h2{font-size:clamp(1.75rem,3.3vw,2.5rem)}
-.head p{color:var(--texto-2);font-size:1.06rem}
-.ibox{width:52px;height:52px;border-radius:12px;background:var(--cobre-suave);color:var(--cobre-txt);display:grid;place-items:center}
-.ibox svg{width:26px;height:26px}
-@media (max-width:700px){section.block{padding-block:64px}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+.h{background:var(--marinho);color:#fff;overflow:hidden;position:relative}
+.h .w{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,460px);gap:56px;align-items:center;padding-block:60px 116px}
+.h h1{color:#fff;font-size:clamp(2.45rem,5.5vw,4.2rem);font-weight:800;line-height:1.03}
+.h h1 span{display:block;color:var(--cobre-c)}
+.h .s{font:600 clamp(1.15rem,2vw,1.42rem)/1.4 var(--t);margin-top:20px;max-width:25em}
+.h ul{display:grid;gap:10px;margin-top:22px;color:var(--claro);font-size:1.06rem}
+.h li{display:flex;gap:11px;align-items:flex-start}.h li svg{width:22px;height:22px;margin-top:2px;color:var(--cobre-c)}
+.ac{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.h .bt.o{color:#fff}.h .bt.o:hover{background:#fff;color:var(--marinho)}
+.foto{position:relative;isolation:isolate}
+.foto::before{content:"";position:absolute;z-index:-1;inset:-26px -40px 40px 34px;border-radius:34px 34px 34px 210px;background:var(--cobre)}
+.foto img{display:block;width:100%;height:auto;border-radius:34px 34px 34px 190px}
+.selo{position:absolute;left:-26px;bottom:44px;border-radius:14px;overflow:hidden;background:#fff;color:var(--marinho);box-shadow:0 18px 40px -14px rgba(0,0,0,.6);font:700 .95rem/1.35 var(--t)}
+.selo b{display:block;background:var(--cobre);padding:7px 16px;font-weight:700}
+.selo span{display:block;padding:8px 16px 10px}.selo small{display:block;font:500 .86rem/1.4 var(--f);color:var(--texto-2)}
+.fx{position:relative;margin-top:-62px;z-index:2}
+.fx ul{background:#fff;border-radius:22px;box-shadow:0 26px 60px -28px rgba(7,24,56,.5);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:26px 8px}
+.fx li{padding:2px 28px;border-left:1px solid var(--linha)}.fx li:first-child{border:0}
+.fx b{display:block;font:800 1.16rem/1.3 var(--t);color:var(--marinho)}.fx span{color:var(--texto-2);font-size:.98rem;line-height:1.45;display:block;margin-top:2px}
+@media (max-width:940px){.h .w{grid-template-columns:minmax(0,1fr);gap:58px;padding-block:44px 104px}.foto{max-width:420px;width:calc(100% - 26px);margin:0 auto}.foto::before{inset:-18px -16px 40px 26px}.selo{left:-10px;bottom:26px}}
+@media (max-width:560px){.h h1{font-size:min(9.8vw,3.2rem)}}
+@media (max-width:700px){.fx ul{grid-template-columns:minmax(0,1fr);padding:8px 22px}.fx li{border-left:0;border-top:1px solid var(--linha);padding:14px 0}}
+
+.on{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.on article{background:var(--fundo);border-radius:22px;padding:26px 22px 0;display:flex;flex-direction:column;overflow:hidden;min-height:410px}
+.on h3{display:flex;gap:10px;align-items:center}.on h3 svg{color:var(--cobre-t)}
+.on p{color:var(--texto-2);font-size:.99rem;margin-top:10px}
+.on .esc{background:var(--marinho)}.on .esc h3{color:#fff}.on .esc h3 svg{color:var(--cobre-c)}.on .esc>p{color:var(--claro)}
+.tela{margin-top:auto;background:#fff;border-radius:16px 16px 0 0;padding:16px;box-shadow:0 -10px 34px -18px rgba(7,24,56,.35);font-size:.9rem;line-height:1.42;color:var(--texto)}
+.fala{border-radius:14px;padding:9px 12px;margin-bottom:8px;width:fit-content;max-width:92%}
+.fala.c{background:#E3F4DF;margin-left:auto;border-bottom-right-radius:4px}.fala.r{background:#EEF1F6;border-bottom-left-radius:4px}
+.tela ol li{display:flex;gap:11px;align-items:center;padding:8px 0;border-top:1px solid var(--linha)}.tela ol li:first-child{border:0;padding-top:0}
+.tela time{flex:none;width:52px;text-align:center;border-radius:9px;background:var(--marinho);color:#fff;font:700 .84rem/1.2 var(--t);padding:6px 2px}
+.br{margin-bottom:12px}.br span{display:flex;justify-content:space-between;font-weight:600}.br i{display:flex;height:16px;border-radius:6px;overflow:hidden;margin-top:5px;gap:2px}.br i u{display:block;height:100%}
+.leg{color:var(--texto-2);font-size:.84rem;margin:0!important}
+.hol div{display:flex;justify-content:space-between;padding:6px 0;border-top:1px solid var(--linha)}.hol div:first-child{border:0;font-weight:700}
+.hol i{display:block;height:9px;border-radius:4px;background:#D5DDEB;align-self:center}
+.nt{text-align:center;color:var(--texto-2);font-size:.92rem;margin-top:16px}
+@media (max-width:1040px){.on{grid-template-columns:repeat(2,minmax(0,1fr))}.on article{min-height:370px}}
+@media (max-width:600px){.on{grid-template-columns:minmax(0,1fr)}.on article{min-height:0}.tela{margin-top:22px}}
+
+.pas{background:var(--marinho);color:#fff}.pas h2{color:#fff}.pas .cab p{color:var(--claro)}
+.abas{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-bottom:34px}
+.abas button{font:700 .98rem/1.2 var(--t);min-height:48px;padding:12px 22px;border-radius:99px;border:1.5px solid #5A6F9C;background:transparent;color:#fff;cursor:pointer}
+.abas button:hover{border-color:var(--cobre-c)}.abas [aria-selected=true]{background:var(--cobre);border-color:var(--cobre);color:var(--marinho)}
+.pn ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;counter-reset:n}
+.pn li{background:var(--marinho-2);border-radius:20px;padding:26px;counter-increment:n}
+.pn li::before{content:counter(n);display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--cobre);color:var(--marinho);font:800 1.1rem/1 var(--t);margin-bottom:16px}
+.pn h3{color:#fff}.pn li p{color:var(--claro);margin-top:8px}
+.pn .c{text-align:center;margin-top:30px}
+@media (max-width:820px){.pn ol{grid-template-columns:minmax(0,1fr);gap:12px}.pn li{padding:20px;display:grid;grid-template-columns:42px minmax(0,1fr);column-gap:16px}.pn li::before{grid-row:1/3;margin:0}}
+@media (max-width:560px){.abas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.abas button{padding:10px 8px;font-size:.93rem}}
+
+.sv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.sv a{display:flex;flex-direction:column;border:1px solid var(--linha);border-radius:20px;padding:26px;text-decoration:none;transition:border-color .15s,box-shadow .15s}
+.sv a:hover{border-color:var(--cobre);box-shadow:0 20px 40px -26px rgba(7,24,56,.55)}
+.sv .ib{width:54px;height:54px;border-radius:15px;background:var(--cobre-s);color:var(--cobre-t);display:grid;place-items:center;margin-bottom:18px}
+.sv p{color:var(--texto-2);margin:8px 0 16px}.sv em{font:700 .97rem/1.3 var(--t);font-style:normal;color:var(--cobre-t);margin-top:auto}
+@media (max-width:940px){.sv{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:600px){.sv{grid-template-columns:minmax(0,1fr)}.sv a{padding:22px}}
+
+.pq{background:var(--fundo)}
+.pq .w{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px 64px;align-items:center}
+.pq .w>div>p{color:var(--texto-2);font-size:1.08rem;margin:14px 0 26px}
+.pq dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.pq dl div{background:#fff;border-radius:18px;padding:20px 22px}.pq dt{font:700 1.08rem/1.3 var(--t);color:var(--marinho);display:flex;gap:10px;align-items:center}.pq dt svg{color:var(--cobre-t)}.pq dd{color:var(--texto-2);margin-top:6px;font-size:.99rem;line-height:1.5}
+@media (max-width:900px){.pq .w{grid-template-columns:minmax(0,1fr)}}@media (max-width:520px){.pq dl{grid-template-columns:minmax(0,1fr)}}
+
+.pl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.pl article{border-radius:24px;padding:32px 28px;background:var(--fundo);display:flex;flex-direction:column}
+.pl h3{font-size:1.42rem;font-weight:800}.pl article>p{color:var(--texto-2);margin-top:8px}
+.pl ul{display:grid;gap:12px;margin:22px 0 28px;padding-top:22px;border-top:1px solid #CDD6E6}
+.pl li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;line-height:1.45}.pl li svg{width:22px;height:22px;color:var(--cobre-t)}
+.pl .bt{margin-top:auto}
+.pl .m{background:var(--marinho);color:#fff}.pl .m h3{color:#fff}.pl .m>p{color:var(--claro)}.pl .m ul{border-color:var(--fio)}.pl .m li svg{color:var(--cobre-c)}
+@media (max-width:940px){.pl{grid-template-columns:minmax(0,1fr)}}
+
+.sb .w{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:44px 72px;align-items:center}
+.sb figure{background:var(--marinho);border-radius:34px 34px 150px 34px;padding:64px 32px 72px;text-align:center;color:#fff}
+.sb figure img{width:min(240px,70%);height:auto}.sb figcaption{font:700 1.5rem/1.3 "Playfair Display",Georgia,serif;margin-top:22px}.sb figcaption small{display:block;font:600 .95rem/1.5 var(--t);color:var(--cobre-c);margin-top:4px}
+.sb .x{display:grid;gap:16px;font-size:1.07rem;color:var(--texto-2)}
+.sb .x ul{display:grid;gap:10px;color:var(--texto);font-weight:600}.sb .x li{display:flex;gap:10px}.sb .x li svg{width:23px;height:23px;color:var(--cobre-t)}
+.sb .bt{width:fit-content;margin-top:8px}
+@media (max-width:860px){.sb .w{grid-template-columns:minmax(0,1fr)}.sb figure{padding:44px 24px 52px;border-radius:28px 28px 100px 28px}}
+
+.fq{background:var(--fundo)}
+.fq .w{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:32px 64px;align-items:start}
+.fq .w>div>p{color:var(--texto-2);margin:12px 0 24px;font-size:1.07rem}
+.fq details{background:#fff;border-radius:16px;margin-bottom:10px}
+.fq summary{cursor:pointer;list-style:none;padding:19px 56px 19px 22px;font:700 1.04rem/1.4 var(--t);color:var(--marinho);position:relative}.fq summary::-webkit-details-marker{display:none}
+.fq summary::after{content:"";position:absolute;right:24px;top:24px;width:9px;height:9px;border:solid var(--cobre-t);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);transition:transform .15s}.fq [open] summary::after{transform:translateY(5px) rotate(225deg)}
+.fq details p{padding:0 22px 20px;color:var(--texto-2)}
+@media (max-width:900px){.fq .w{grid-template-columns:minmax(0,1fr)}}
+
+.ct .cx{background:var(--marinho);color:#fff;border-radius:32px;padding:clamp(28px,5vw,60px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 60px;align-items:start}
+.ct h2{color:#fff}.ct .cx>div>p{color:var(--claro);margin-top:14px;font-size:1.08rem}
+.ct dl{display:grid;gap:16px;margin-top:28px}.ct dl div{display:grid;grid-template-columns:46px minmax(0,1fr);gap:14px;align-items:center}.ct dl svg{width:46px;height:46px;padding:11px;border-radius:14px;background:var(--marinho-2);color:var(--cobre-c)}
+.ct dt{font-size:.92rem;color:var(--claro);line-height:1.3}.ct dd{font:700 1.08rem/1.35 var(--t)}.ct dl div>span{display:block}
+.ct form{background:#fff;color:var(--texto);border-radius:22px;padding:clamp(20px,3vw,30px);display:grid;gap:15px}
+.ct label{display:grid;gap:6px;font-weight:600;font-size:.96rem}
+.ct :is(input,select,textarea){font:400 1rem/1.4 var(--f);min-height:50px;padding:12px 15px;border:1.5px solid #B9C4D8;border-radius:12px;background:#fff;color:var(--texto);width:100%}.ct textarea{min-height:96px;resize:vertical}
+.ct small{color:var(--texto-2);font-size:.9rem}
+@media (max-width:860px){.ct .cx{grid-template-columns:minmax(0,1fr)}.ct>.w{padding-inline:0}.ct .cx{border-radius:0;padding:56px 18px}.ct{padding-block:0}}
 </style>
 </head>
 <body>
-
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M14 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="i-wa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" fill="currentColor" d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.4 5 5.2-1.4A9.8 9.8 0 1 0 12 2.2zm0 17.9a8.1 8.1 0 0 1-4.1-1.1l-.3-.2-3.1.8.8-3-.2-.3A8.1 8.1 0 1 1 12 20.1zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.8 11.8 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></symbol>
-  <symbol id="i-ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1.1" fill="currentColor" stroke="none"/></symbol>
-  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
-  <symbol id="i-monitor" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></symbol>
-  <symbol id="i-store" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9l1.5-5h13L20 9M4 9h16M4 9c0 1.7 1.3 3 3 3s2.8-1.3 2.8-3c0 1.7 1.3 3 2.2 3s2.2-1.3 2.2-3c0 1.7 1.1 3 2.8 3s3-1.3 3-3M5.5 12v8h13v-8M10 20v-4.5h4V20"/></symbol>
-  <symbol id="i-receipt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-2-1.5-2 1.5-2-1.5-2 1.5-2-1.5L6 21z"/><path d="M9 8h6M9 11.5h6M9 15h3.5"/></symbol>
-  <symbol id="i-team" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.5-3.4 3-5.5 6-5.5s5.5 2.1 6 5.5M16 5.2a3 3 0 0 1 0 5.6M18 14.8c1.6.7 2.7 2.4 3 5.2"/></symbol>
-  <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16M7 16v-4M12 16V8M17 16v-6"/></symbol>
-  <symbol id="i-calc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7.5h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/></symbol>
-  <symbol id="i-edit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><path d="M17.5 3.5a2.1 2.1 0 0 1 3 3L13 14l-4 1 1-4z"/></symbol>
-  <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
-  <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
-  <symbol id="i-grad" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 2.5 9 2.5 12 0v-5"/></symbol>
-  <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.8-3.9 3.7-6.2 7.5-6.2s6.7 2.3 7.5 6.2"/></symbol>
-  <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20S3.5 14.8 3.5 9A4.6 4.6 0 0 1 12 6.6 4.6 4.6 0 0 1 20.5 9C20.5 14.8 12 20 12 20z"/></symbol>
-  <symbol id="i-cut" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6.5" r="2.8"/><circle cx="6" cy="17.5" r="2.8"/><path d="M8.4 8L20 17M8.4 16L20 7"/></symbol>
-  <symbol id="i-car" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16v-4l2-5.5h12L20 12v4zM4 12h16"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/></symbol>
+  <symbol id="ok" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor" opacity=".18"/><path d="M7.5 12.4l3 3 6-6.4" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.4 5 5.2-1.4A9.8 9.8 0 1 0 12 2.2zm0 17.9a8.1 8.1 0 0 1-4.1-1.1l-.3-.2-3.1.8.8-3-.2-.3A8.1 8.1 0 1 1 12 20.1zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.8 11.8 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="cmp" viewBox="0 0 24 24"><path d="M4 20h16M7 16V9M12 16V5M17 16v-4"/></symbol>
+  <symbol id="fol" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></symbol>
+  <symbol id="loja" viewBox="0 0 24 24"><path d="M4 9l1.5-5h13L20 9M4 9h16M4 9c0 1.7 1.3 3 3 3s2.6-1.3 2.6-3c0 1.7 1.1 3 2.4 3s2.4-1.3 2.4-3c0 1.7 1.1 3 2.6 3s3-1.3 3-3M5.5 12v8h13v-8"/></symbol>
+  <symbol id="rec" viewBox="0 0 24 24"><path d="M6 3h12v18l-2-1.5-2 1.5-2-1.5-2 1.5-2-1.5L6 21zM9 8h6M9 12h6"/></symbol>
+  <symbol id="eqp" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.5-3.4 3-5.5 6-5.5s5.5 2.1 6 5.5M16 5.2a3 3 0 0 1 0 5.6M18 14.8c1.6.7 2.7 2.4 3 5.2"/></symbol>
+  <symbol id="edt" viewBox="0 0 24 24"><path d="M13 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7M17.5 3.5a2.1 2.1 0 0 1 3 3L13 14l-4 1 1-4z"/></symbol>
+  <symbol id="cor" viewBox="0 0 24 24"><path d="M12 20S3.5 14.8 3.5 9A4.6 4.6 0 0 1 12 6.6 4.6 4.6 0 0 1 20.5 9C20.5 14.8 12 20 12 20z"/></symbol>
+  <symbol id="tes" viewBox="0 0 24 24"><circle cx="6" cy="6.5" r="2.8"/><circle cx="6" cy="17.5" r="2.8"/><path d="M8.4 8L20 17M8.4 16L20 7"/></symbol>
+  <symbol id="car" viewBox="0 0 24 24"><path d="M4 16v-4l2-5.5h12L20 12v4zM4 12h16"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/></symbol>
+  <symbol id="pes" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.8-3.9 3.7-6.2 7.5-6.2s6.7 2.3 7.5 6.2"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
 </svg>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo"><div class="w">
+  <a class="marca" href="#conteudo" aria-label="Roberto Brandão Contador, início"><img src="logo.svg" alt="" width="64" height="37"><span><b>Roberto Brandão Contador</b><small>RB Soluções Contábeis</small></span></a>
+  <nav aria-label="Principal"><a href="#online">Como atendo</a><a href="#servicos">Serviços</a><a href="#planos">Planos MEI</a><a href="#sobre">Sobre mim</a><a href="#duvidas">Dúvidas</a></nav>
+  <a class="bt" data-z="">Fale comigo</a>
+  <details class="menu"><summary aria-label="Abrir o menu"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><ul><li><a href="#online">Como atendo</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#planos">Planos MEI</a></li><li><a href="#sobre">Sobre mim</a></li><li><a href="#duvidas">Dúvidas</a></li><li><a href="#contato">Contato</a></li></ul></details>
+</div></header>
 
-<style>
-.topbar{background:var(--marinho);color:var(--claro-2);font-size:.86rem;padding-top:env(safe-area-inset-top,0px)}
-.topbar .wrap{display:flex;justify-content:space-between;gap:6px 24px;padding-block:8px}
-.topbar span,.topbar a{display:inline-flex;align-items:center;gap:7px;text-decoration:none}
-.topbar a:hover{color:#fff}
-.topbar svg{width:15px;height:15px;color:var(--cobre-claro)}
-.topbar .r{gap:22px}
-header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:6;background:#fff;border-bottom:1px solid var(--linha)}
-header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:12px}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
-.brand img{width:66px;height:38px;flex:none}
-.brand b{display:block;font:700 1.22rem/1.15 "Playfair Display",Georgia,serif;color:#0F1B3D;white-space:nowrap}
-.brand small{display:block;font:600 .73rem/1.3 var(--t);color:var(--cobre-txt);white-space:nowrap}
-nav.links{display:flex;gap:24px;font-size:.94rem;font-weight:600}
-nav.links a{text-decoration:none;color:var(--texto-2);padding-block:8px;border-bottom:2px solid transparent;white-space:nowrap}
-nav.links a:hover{color:var(--marinho);border-color:var(--cobre)}
-header .btn{min-height:44px;padding:10px 18px;font-size:.9rem;white-space:nowrap}
-@media (max-width:1100px){nav.links{display:none}}
-@media (max-width:820px){.topbar .l{display:none}.topbar .r{width:100%;justify-content:space-between}}
-@media (max-width:640px){header .btn{display:none}}
-</style>
-<div class="topbar">
-  <div class="wrap">
-    <span class="l"><svg aria-hidden="true"><use href="#i-pin"/></svg>Fortaleza (CE) · Atendimento online para todo o Brasil</span>
-    <span class="r">
-      <a href="https://wa.me/5585988716021" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>(85) 98871-6021</a>
-      <a href="https://www.instagram.com/robertocontador_/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg>@robertocontador_</a>
-    </span>
+<main id="conteudo">
+<section class="h"><div class="w">
+  <div>
+    <h1>Roberto Brandão <span>Contador</span></h1>
+    <p class="s">Contabilidade digital para autônomos, profissionais liberais e MEI.</p>
+    <ul>
+      <li><svg aria-hidden="true"><use href="#ok"/></svg>Abro e cuido do seu CNPJ pela internet</li>
+      <li><svg aria-hidden="true"><use href="#ok"/></svg>Envio suas guias e aviso antes do vencimento</li>
+      <li><svg aria-hidden="true"><use href="#ok"/></svg>Respondo você pessoalmente no WhatsApp</li>
+    </ul>
+    <div class="ac"><a class="bt" data-z="Quero abrir meu CNPJ.">Abrir meu CNPJ</a><a class="bt o" href="#planos">Ver planos para MEI</a></div>
   </div>
-</div>
+  <div class="foto"><img src="roberto-brandao-contador.webp" width="468" height="498" alt="Roberto Brandão, contador, de camisa azul-marinho e braços cruzados, em frente a uma estante de livros" fetchpriority="high"><div class="selo"><b>Contador em Fortaleza</b><span>Roberto Brandão<small>CRC/CE 30161/O-7</small></span></div></div>
+</div></section>
+<div class="w fx"><ul>
+  <li><b>100% online</b><span>Fortaleza e todo o Brasil</span></li>
+  <li><b>Sempre comigo</b><span>Sem central e sem troca de atendente</span></li>
+  <li><b>Proposta antes</b><span>Você sabe o que está incluído e quanto custa</span></li>
+</ul></div>
 
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="#inicio" aria-label="Roberto Brandão Contador, início">
-      <img src="logo.svg" alt="" width="66" height="38">
-      <span><b>Roberto Brandão Contador</b><small>RB Soluções Contábeis</small></span>
-    </a>
-    <nav class="links" aria-label="Menu principal">
-      <a href="#sobre">Sobre mim</a><a href="#servicos">Serviços</a><a href="#publico">Quem atendo</a><a href="#planos">Planos MEI</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a>
-    </nav>
-    <a class="btn" href="#contato">Fale comigo</a>
+<section class="b" id="online"><div class="w">
+  <div class="cab"><h2>Sua contabilidade resolvida <em>pelo celular</em></h2><p>Você manda mensagem, envia os documentos e recebe tudo pela internet.</p></div>
+  <div class="on">
+    <article class="esc"><h3><svg class="i" aria-hidden="true"><use href="#wa"/></svg>WhatsApp</h3><p>Tire dúvidas e receba guias direto comigo.</p><div class="tela" aria-label="Exemplo de conversa"><div class="fala c">Oi, Roberto! A guia deste mês já saiu?</div><div class="fala r">Já. Vence dia 20, estou enviando agora.</div><div class="fala r" style="display:flex;gap:8px;align-items:center;font-weight:600"><svg class="i" style="width:20px;height:20px" aria-hidden="true"><use href="#fol"/></svg>DAS do mês.pdf</div></div></article>
+    <article><h3><svg class="i" aria-hidden="true"><use href="#cal"/></svg>Prazos</h3><p>Os próximos vencimentos, sempre atualizados aqui.</p><div class="tela"><ol id="agenda"><li><time>dia 15</time>INSS do autônomo</li><li><time>dia 20</time>DAS do MEI e do Simples</li><li><time>dia 20</time>FGTS Digital</li></ol></div></article>
+    <article><h3><svg class="i" aria-hidden="true"><use href="#cmp"/></svg>Comparação</h3><p>Autônomo ou CNPJ: você vê o custo de cada um com os seus números.</p><div class="tela" aria-label="Exemplo de comparação, sem valores reais"><div class="br"><span>Como autônomo</span><i><u style="width:52%;background:#10254F"></u><u style="width:28%;background:#8FA3CB"></u></i></div><div class="br"><span>Com CNPJ</span><i><u style="width:34%;background:#10254F"></u><u style="width:22%;background:#8FA3CB"></u><u style="width:24%;background:#D98E58"></u></i></div><p class="leg">Imposto, INSS e contabilidade</p></div></article>
+    <article><h3><svg class="i" aria-hidden="true"><use href="#fol"/></svg>Folha</h3><p>Holerites, férias e eSocial de quem trabalha com você.</p><div class="tela hol" aria-label="Exemplo de holerite"><div>Recibo de pagamento</div><div>Salário<i style="width:62px"></i></div><div>INSS<i style="width:40px"></i></div><div>FGTS<i style="width:46px"></i></div><div>Líquido<i style="width:70px;background:#D98E58"></i></div></div></article>
   </div>
-</header>
+  <p class="nt">A conversa, a comparação e o holerite são exemplos ilustrativos. As datas consideram fins de semana e feriados nacionais.</p>
+</div></section>
 
-<main id="inicio">
-<style>
-.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(ellipse 50% 70% at 82% 45%,rgba(208,138,88,.26),rgba(208,138,88,0) 70%),linear-gradient(180deg,#0B1D44,#071029)}
-.hero::before,.hero::after{content:"";position:absolute;border:2px solid rgba(208,138,88,.4);border-radius:50%;width:620px;height:620px}
-.hero::before{top:-330px;right:-210px}.hero::after{bottom:-480px;left:-330px}
-.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:center;padding-block:76px 84px}
-.hero h1{color:#fff;font-size:clamp(2.35rem,5.6vw,4.2rem);line-height:1.04}
-.hero h1 span{color:var(--cobre-claro);display:block}
-.hero .sub{font:700 clamp(1.15rem,2vw,1.45rem)/1.35 var(--t);margin-top:20px;max-width:26em;text-wrap:balance}
-.hero .lede{font-size:1.12rem;color:var(--claro-2);max-width:50ch;margin-top:14px}
-.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.hero .out{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px #7F92B8}
-.hero .out:hover{background:#fff;color:var(--marinho)}
-.trust{display:flex;flex-wrap:wrap;gap:10px 26px;margin:32px 0 0;padding:0;list-style:none;font-size:.93rem;font-weight:600}
-.trust li{display:flex;align-items:center;gap:8px}
-.trust svg{width:18px;height:18px;color:var(--cobre-claro)}
-.agenda{background:#fff;color:var(--texto);border-radius:16px;padding:26px 26px 20px;box-shadow:0 34px 70px -30px #000}
-.agenda h2{font-size:1.25rem}
-.agenda>p{color:var(--texto-2);font-size:.9rem;margin-top:4px}
-.agenda ul{list-style:none;margin:14px 0 0;padding:0}
-.agenda li{display:grid;grid-template-columns:54px minmax(0,1fr) auto;gap:14px;align-items:center;padding:11px 0;border-top:1px solid var(--linha)}
-.agenda time{display:grid;justify-items:center;background:var(--marinho);color:#fff;border-radius:9px;padding:6px 0 7px;font:600 .8rem/1.1 var(--t)}
-.agenda time b{font-size:1.3rem;font-weight:800}
-.agenda li strong{display:block;font-size:.97rem;line-height:1.3}
-.agenda li small{display:block;color:var(--texto-2);font-size:.83rem;line-height:1.4}
-.agenda li em{font-style:normal;font-weight:600;font-size:.83rem;color:var(--cobre-txt);white-space:nowrap}
-.agenda .nota{border-top:1px solid var(--linha);padding-top:12px;margin-top:0;font-size:.82rem}
-@media (max-width:920px){.hero .wrap{grid-template-columns:minmax(0,1fr);gap:40px;padding-block:52px 60px}.agenda{padding:22px 18px 16px}.hero::before{display:none}}
-</style>
-  <section class="hero">
-    <div class="wrap">
-      <div>
-        <h1>Roberto Brandão <span>Contador</span></h1>
-        <p class="sub">Contabilidade para autônomos, profissionais liberais e MEI</p>
-        <p class="lede">Cuido do CNPJ, dos impostos e da folha de pagamento, com orientação para você pagar o imposto certo e tomar decisões com segurança.</p>
-        <div class="ctas">
-          <a class="btn" href="https://wa.me/5585988716021?text=Ol%C3%A1%2C%20Roberto%21%20Quero%20abrir%20meu%20CNPJ." target="_blank" rel="noopener">Abrir meu CNPJ</a>
-          <a class="btn out" href="#planos">Ver planos para MEI</a>
-        </div>
-        <ul class="trust">
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Atendimento 100% digital</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Você fala direto comigo</li>
-        </ul>
-      </div>
-      <aside class="agenda" aria-labelledby="t-agenda">
-        <h2 id="t-agenda">Próximos vencimentos</h2>
-        <p>O que pagar ou entregar, em ordem de data</p>
-        <ul id="agenda">
-          <li><time><b>15</b>mês</time><div><strong>INSS do autônomo</strong><small>Quem recolhe por conta própria</small></div></li>
-          <li><time><b>20</b>mês</time><div><strong>DAS do MEI e do Simples Nacional</strong><small>Referente ao mês anterior</small></div></li>
-          <li><time><b>20</b>mês</time><div><strong>FGTS Digital</strong><small>Para quem tem empregado</small></div></li>
-        </ul>
-        <p class="nota">Considera fins de semana e feriados nacionais. Confira a data na sua guia.</p>
-      </aside>
-    </div>
-  </section>
+<section class="b pas" id="passos"><div class="w">
+  <div class="cab"><h2>O que você precisa agora?</h2><p>Escolha a sua situação e veja como funciona.</p></div>
+  <div class="abas" role="tablist" aria-label="Situações"></div>
+  <div id="pns"></div>
+</div></section>
 
-<style>
-.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:start}
-.about .txt{display:grid;gap:18px;color:var(--texto-2);font-size:1.04rem}
-.resp{display:flex;gap:16px;align-items:center;margin-top:6px;padding-top:22px;border-top:1px solid var(--linha)}
-.resp img{flex:none;width:64px;height:64px;border-radius:14px}
-.resp b{display:block;font:700 1.08rem/1.3 var(--t);color:var(--marinho)}
-.resp span{display:block;font-size:.94rem;line-height:1.5}
-.values{display:grid;gap:16px}
-.value{display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;padding:20px;border:1px solid var(--linha);border-radius:12px}
-.value b{display:block;font:700 1.05rem/1.4 var(--t);color:var(--marinho)}
-.value span:not(.ibox){color:var(--texto-2);font-size:.96rem}
-@media (max-width:920px){.about{grid-template-columns:minmax(0,1fr);gap:36px}}
-</style>
-  <section class="block" id="sobre">
-    <div class="wrap about">
-      <div class="txt">
-        <h2>Contabilidade que explica, não só entrega a guia</h2>
-        <p>Sou contador em Fortaleza e atendo de forma independente, pela marca RB Soluções Contábeis, quem trabalha por conta própria e quem está começando a empresa: autônomos, profissionais liberais, MEI e pequenos negócios do Simples Nacional.</p>
-        <p>Além de manter as obrigações em dia, mostro com números o que muda no seu bolso entre atender como pessoa física, ser MEI ou ter uma empresa, para você escolher sabendo quanto custa cada caminho.</p>
-        <div class="resp"><img src="favicon.svg" alt="" width="64" height="64"><div><b>Roberto Brandão</b><span>Contador · CRC/CE 30161/O-7<br>Ciências Contábeis pela UFC, pós-graduado em Direito do Trabalho</span></div></div>
-      </div>
-      <div class="values">
-        <div class="value"><span class="ibox"><svg aria-hidden="true"><use href="#i-chat"/></svg></span><div><b>Atendimento direto</b><span>Você conversa comigo pelo WhatsApp, e sou eu quem cuida da sua contabilidade.</span></div></div>
-        <div class="value"><span class="ibox"><svg aria-hidden="true"><use href="#i-calc"/></svg></span><div><b>Decisão com conta feita</b><span>Antes de mudar de regime ou abrir CNPJ, você vê a comparação em reais para o seu caso.</span></div></div>
-        <div class="value"><span class="ibox"><svg aria-hidden="true"><use href="#i-eye"/></svg></span><div><b>Linguagem simples</b><span>Prazo, imposto e obrigação explicados sem contabilês.</span></div></div>
-      </div>
-    </div>
-  </section>
+<section class="b" id="servicos"><div class="w">
+  <div class="cab"><h2>Serviços para cada <em>fase do seu trabalho</em></h2></div>
+  <div class="sv">
+    <a data-z="Quero abrir um CNPJ."><span class="ib"><svg class="i" aria-hidden="true"><use href="#loja"/></svg></span><h3>Abertura de CNPJ</h3><p>MEI ou microempresa, com a atividade e o regime de tributação definidos antes do registro.</p><em>Quero abrir →</em></a>
+    <a data-z="Quero ajuda com a rotina do meu MEI."><span class="ib"><svg class="i" aria-hidden="true"><use href="#rec"/></svg></span><h3>MEI em dia</h3><p>Guia do DAS todo mês, declaração anual e acompanhamento do limite de faturamento.</p><em>Quero manter em dia →</em></a>
+    <a data-z="Tenho empresa no Simples Nacional e quero contabilidade mensal."><span class="ib"><svg class="i" aria-hidden="true"><use href="#cmp"/></svg></span><h3>Contabilidade e Simples Nacional</h3><p>Escrituração, cálculo mensal do Simples, acompanhamento do Fator R e declarações.</p><em>Quero contratar →</em></a>
+    <a data-z="Preciso de ajuda com folha de pagamento."><span class="ib"><svg class="i" aria-hidden="true"><use href="#eqp"/></svg></span><h3>Departamento pessoal</h3><p>Admissão, folha, férias, 13º, rescisão, eSocial e FGTS Digital, inclusive para o MEI que tem empregado.</p><em>Quero organizar →</em></a>
+    <a data-z="Quero comparar ser autônomo com ter CNPJ."><span class="ib"><svg class="i" aria-hidden="true"><use href="#fol"/></svg></span><h3>Planejamento tributário</h3><p>Comparação entre carnê-leão e CNPJ para quem é autônomo, e revisão do regime de quem já tem empresa.</p><em>Quero comparar →</em></a>
+    <a data-z="Preciso regularizar ou encerrar um CNPJ."><span class="ib"><svg class="i" aria-hidden="true"><use href="#edt"/></svg></span><h3>Regularização e baixa</h3><p>Guias atrasadas, parcelamento, alteração de dados e encerramento do CNPJ.</p><em>Quero resolver →</em></a>
+  </div>
+</div></section>
 
-<style>
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-.card{background:#fff;border:1px solid var(--linha);border-radius:14px;padding:28px;display:flex;flex-direction:column;gap:14px;transition:border-color .2s,box-shadow .2s}
-.card:hover{border-color:var(--cobre);box-shadow:0 18px 36px -24px rgba(7,24,56,.45)}
-.card h3{font-size:1.14rem;font-weight:700}
-.card p{color:var(--texto-2);font-size:.96rem;flex:1}
-.card a{display:inline-flex;align-items:center;gap:6px;min-height:32px;font-weight:700;font-size:.93rem;color:var(--cobre-txt);text-decoration:none}
-.card a:hover{text-decoration:underline}
-.card a svg{width:16px;height:16px}
-@media (max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:620px){.grid{grid-template-columns:minmax(0,1fr)}}
-</style>
-  <section class="block alt" id="servicos">
-    <div class="wrap">
-      <div class="head center">
-        <h2>Serviços para cada fase do seu negócio</h2>
-        <p>Da abertura do CNPJ à rotina de todo mês.</p>
-      </div>
-      <div class="grid">
-        <article class="card"><span class="ibox"><svg aria-hidden="true"><use href="#i-store"/></svg></span><h3>Abertura de CNPJ</h3><p>MEI ou microempresa, com a escolha da atividade, do tipo de empresa e do regime de tributação antes do registro.</p><a data-s="abertura de CNPJ">Solicitar orçamento <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></article>
-        <article class="card"><span class="ibox"><svg aria-hidden="true"><use href="#i-receipt"/></svg></span><h3>MEI em dia</h3><p>Guia do DAS todo mês, declaração anual (DASN-SIMEI) e acompanhamento do faturamento para você não passar do limite sem perceber.</p><a data-s="acompanhamento do MEI">Solicitar orçamento <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></article>
-        <article class="card"><span class="ibox"><svg aria-hidden="true"><use href="#i-chart"/></svg></span><h3>Contabilidade e Simples Nacional</h3><p>Escrituração, apuração mensal do Simples, acompanhamento do Fator R e declarações da microempresa.</p><a data-s="contabilidade e Simples Nacional">Solicitar orçamento <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></article>
-        <article class="card"><span class="ibox"><svg aria-hidden="true"><use href="#i-team"/></svg></span><h3>Departamento pessoal</h3><p>Admissão, folha de pagamento, férias, 13º, rescisão, eSocial e FGTS Digital, inclusive para o MEI que tem empregado.</p><a data-s="departamento pessoal">Solicitar orçamento <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></article>
-        <article class="card"><span class="ibox"><svg aria-hidden="true"><use href="#i-calc"/></svg></span><h3>Planejamento tributário</h3><p>Comparação entre carnê-leão e CNPJ para o profissional autônomo, e revisão do regime de quem já tem empresa.</p><a data-s="planejamento tributário">Solicitar orçamento <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></article>
-        <article class="card"><span class="ibox"><svg aria-hidden="true"><use href="#i-edit"/></svg></span><h3>Alteração, regularização e baixa</h3><p>DAS em atraso, parcelamento, mudança de endereço ou atividade, saída do MEI para microempresa e encerramento do CNPJ.</p><a data-s="alteração, regularização ou baixa">Solicitar orçamento <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></article>
-      </div>
-    </div>
-  </section>
+<section class="b pq" id="publico"><div class="w">
+  <div><h2>Contabilidade para quem <em>vive do próprio trabalho</em></h2><p>Cada atividade tem regra própria. Me diga a sua e eu explico o que muda para você.</p><a class="bt az" data-z="Quero saber o que muda para a minha profissão: ">Falar da minha profissão</a></div>
+  <dl>
+    <div><dt><svg class="i" aria-hidden="true"><use href="#cor"/></svg>Saúde</dt><dd>Psicólogos, fisioterapeutas e outros profissionais que atendem por sessão ou consulta.</dd></div>
+    <div><dt><svg class="i" aria-hidden="true"><use href="#tes"/></svg>Beleza</dt><dd>Salões, barbearias, manicures e profissionais de estética.</dd></div>
+    <div><dt><svg class="i" aria-hidden="true"><use href="#car"/></svg>Transporte</dt><dd>Motoristas e transportadores autônomos ou com CNPJ.</dd></div>
+    <div><dt><svg class="i" aria-hidden="true"><use href="#pes"/></svg>Autônomos e liberais</dt><dd>Quem presta serviço por conta própria e recebe de pessoas ou empresas.</dd></div>
+  </dl>
+</div></section>
 
-<style>
-.dark{background:var(--marinho);color:#fff}
-.dark h2{color:#fff}.dark .head p{color:var(--claro-2)}
-.segs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;list-style:none;margin:0;padding:0}
-.segs li{border:1px solid var(--linha-esc);background:var(--marinho-2);border-radius:12px;padding:24px 12px;display:grid;justify-items:center;align-content:start;gap:12px;text-align:center;font-weight:600;font-size:.96rem;line-height:1.35}
-.segs svg{width:30px;height:30px;color:var(--cobre-claro)}
-@media (max-width:1000px){.segs{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (max-width:560px){.segs{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style>
-  <section class="block dark" id="publico">
-    <div class="wrap">
-      <div class="head center">
-        <h2>Quem eu atendo</h2>
-        <p>De quem ainda atende como pessoa física a quem já tem empresa no Simples Nacional.</p>
-      </div>
-      <ul class="segs">
-        <li><svg aria-hidden="true"><use href="#i-user"/></svg>Autônomos</li>
-        <li><svg aria-hidden="true"><use href="#i-heart"/></svg>Psicólogos e fisioterapeutas</li>
-        <li><svg aria-hidden="true"><use href="#i-grad"/></svg>Outros profissionais liberais</li>
-        <li><svg aria-hidden="true"><use href="#i-cut"/></svg>Beleza e estética</li>
-        <li><svg aria-hidden="true"><use href="#i-car"/></svg>Transporte</li>
-        <li><svg aria-hidden="true"><use href="#i-store"/></svg>MEI e microempresas</li>
-      </ul>
-    </div>
-  </section>
+<section class="b" id="planos"><div class="w">
+  <div class="cab"><h2>Planos para <em>MEI</em></h2><p>Compare o que está incluído e peça a sua proposta.</p></div>
+  <div class="pl">
+    <article><h3>Essencial</h3><p>Para manter as obrigações em dia.</p><ul data-i="Guia do DAS todo mês|Lembrete de vencimento|Declaração anual (DASN-SIMEI)|Controle básico do faturamento|Suporte para dúvidas"></ul><a class="bt o" data-z="Quero uma proposta do plano MEI Essencial.">Pedir proposta</a></article>
+    <article class="m"><h3>Acompanhamento</h3><p>Para crescer de olho no limite do MEI.</p><ul data-i="Tudo do Essencial|Conferência mensal do faturamento|Acompanhamento do limite anual|Relatório mensal de receitas|Orientação sobre notas fiscais"></ul><a class="bt" data-z="Quero uma proposta do plano MEI Acompanhamento.">Pedir proposta</a></article>
+    <article><h3>Gestão</h3><p>Para decidir com base nos números.</p><ul data-i="Tudo do Acompanhamento|Fluxo de caixa mensal|Controle de receitas e despesas|Estimativa de lucro|Reunião a cada três meses|Orientação para definir preços"></ul><a class="bt o" data-z="Quero uma proposta do plano MEI Gestão.">Pedir proposta</a></article>
+  </div>
+  <p class="nt">A guia DAS, o imposto mensal do MEI, não está incluída nos planos: você paga direto ao governo.</p>
+</div></section>
 
-<style>
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;list-style:none;margin:0;padding:0;counter-reset:s}
-.steps li{counter-increment:s;display:grid;gap:10px;align-content:start}
-.steps li::before{content:counter(s);width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--marinho);color:var(--cobre-claro);font:800 1.1rem/1 var(--t)}
-.steps b{font:700 1.06rem/1.3 var(--t);color:var(--marinho)}
-.steps p{color:var(--texto-2);font-size:.96rem}
-@media (max-width:920px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 22px}}
-@media (max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
-</style>
-  <section class="block" id="como">
-    <div class="wrap">
-      <div class="head"><h2>Como funciona</h2></div>
-      <ol class="steps">
-        <li><b>Primeiro contato</b><p>Você chama no WhatsApp ou preenche o formulário e conta o que faz e do que precisa.</p></li>
-        <li><b>Análise</b><p>Analiso a sua situação: atividade, faturamento, impostos pagos e pendências.</p></li>
-        <li><b>Proposta</b><p>Você recebe o serviço indicado e o valor, antes de fechar qualquer coisa.</p></li>
-        <li><b>Início</b><p>Assumo a rotina e você envia os documentos pela internet.</p></li>
-      </ol>
-    </div>
-  </section>
+<section class="b sb" id="sobre" style="padding-top:0"><div class="w">
+  <figure><img src="logo-claro.svg" alt="" width="240" height="139"><figcaption>RB Soluções Contábeis<small>Contabilidade Digital e Consultiva</small></figcaption></figure>
+  <div class="x"><h2>Um contador que você <em>conhece pelo nome</em></h2>
+    <p>Sou Roberto Brandão, contador em Fortaleza. Trabalho de forma independente, com a marca RB Soluções Contábeis, e cuido pessoalmente da contabilidade de quem me contrata.</p>
+    <p>Antes de abrir empresa ou mudar de regime, faço a conta com os seus números e explico o que muda, sem contabilês.</p>
+    <ul><li><svg aria-hidden="true"><use href="#ok"/></svg>Contador registrado, CRC/CE 30161/O-7</li><li><svg aria-hidden="true"><use href="#ok"/></svg>Ciências Contábeis pela UFC</li><li><svg aria-hidden="true"><use href="#ok"/></svg>Pós-graduação em Direito do Trabalho</li></ul>
+    <a class="bt az" data-z="">Conversar comigo</a></div>
+</div></section>
 
-<style>
-.planos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}
-.plano{background:#fff;border:1px solid var(--linha);border-radius:16px;padding:30px 26px;display:flex;flex-direction:column;gap:18px}
-.plano h3{font-size:1.35rem}
-.plano>p{color:var(--texto-2);font-size:.96rem}
-.plano ul{list-style:none;margin:0;padding:18px 0 0;border-top:1px solid var(--linha);display:grid;gap:11px;flex:1;align-content:start;font-size:.96rem;line-height:1.45}
-.plano li{display:grid;grid-template-columns:18px minmax(0,1fr);gap:10px}
-.plano li svg{width:18px;height:18px;margin-top:2px;color:var(--cobre-txt)}
-.plano .btn{background:transparent;box-shadow:inset 0 0 0 1.5px var(--marinho)}
-.plano .btn:hover{background:var(--marinho);color:#fff}
-.plano.meio{background:var(--marinho);border-color:var(--marinho);color:#fff}
-.plano.meio h3{color:#fff}
-.plano.meio>p{color:var(--claro-2)}
-.plano.meio ul{border-color:var(--linha-esc)}
-.plano.meio li svg{color:var(--cobre-claro)}
-.plano.meio .btn{background:var(--cobre);color:var(--marinho);box-shadow:none}
-.plano.meio .btn:hover{background:var(--cobre-claro)}
-.obs{color:var(--texto-2);font-size:.92rem;margin-top:18px}
-.avulsos{margin-top:48px}
-.avulsos h3{font-size:1.2rem;margin-bottom:12px}
-.avulsos ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:40px;list-style:none;margin:0;padding:0}
-.avulsos li{padding:12px 0;border-top:1px solid var(--linha);font-weight:600}
-@media (max-width:920px){.planos{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:700px){.avulsos ul{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}}
-</style>
-  <section class="block alt" id="planos">
-    <div class="wrap">
-      <div class="head center">
-        <h2>Planos para MEI</h2>
-        <p>Veja o que está incluído em cada um e peça uma proposta.</p>
-      </div>
-      <div class="planos">
-        <article class="plano"><h3>MEI Essencial</h3><p>Para quem está começando e quer as obrigações em dia.</p>
-          <ul data-i="Emissão e envio mensal do DAS|Lembretes de vencimento|Controle básico de faturamento, com os dados que você envia|Declaração anual DASN-SIMEI incluída|Suporte para dúvidas do dia a dia"></ul>
-          <a class="btn" data-s="o plano MEI Essencial">Pedir proposta</a></article>
-        <article class="plano meio"><h3>MEI Acompanhamento</h3><p>Para acompanhar de perto o crescimento e o limite do MEI.</p>
-          <ul data-i="Tudo do plano Essencial|Conferência mensal do faturamento|Acompanhamento do limite anual do MEI|Relatório mensal de receitas organizado|Orientação sobre notas fiscais e regularidade"></ul>
-          <a class="btn" data-s="o plano MEI Acompanhamento">Pedir proposta</a></article>
-        <article class="plano"><h3>MEI Gestão</h3><p>Para entender os números e decidir com segurança.</p>
-          <ul data-i="Tudo do plano Acompanhamento|Fluxo de caixa mensal|Controle de receitas e despesas|Estimativa de resultado (lucro)|Reunião trimestral de análise|Orientação para precificação e crescimento"></ul>
-          <a class="btn" data-s="o plano MEI Gestão">Pedir proposta</a></article>
-      </div>
-      <p class="obs">Os planos não incluem a guia DAS, o imposto mensal do MEI, que você paga diretamente ao governo. Para microempresas e profissionais liberais com CNPJ, monto uma proposta conforme o seu caso.</p>
-      <div class="avulsos">
-        <h3>Serviços avulsos para MEI</h3>
-        <ul><li>Abertura do MEI</li><li>Declaração anual</li><li>DAS em atraso</li><li>Parcelamento</li><li>Alteração ou baixa</li><li>Consultoria pontual</li></ul>
-      </div>
-    </div>
-  </section>
+<section class="b fq" id="duvidas"><div class="w">
+  <div><h2>Dúvidas frequentes</h2><p>Não achou a sua? Me pergunte no WhatsApp.</p><a class="bt az" data-z="Tenho uma dúvida: ">Fazer uma pergunta</a></div>
+  <div>
+    <details open><summary>Vale a pena abrir CNPJ ou continuar como autônomo?</summary><p>Depende de quanto você recebe, das despesas que pode lançar no livro-caixa e de quem são seus clientes. Como pessoa física, o imposto segue a tabela progressiva, pelo carnê-leão. Com CNPJ, entram o Simples Nacional, o INSS sobre o pró-labore e o custo da contabilidade. Faço essa conta com os seus números antes de você decidir.</p></details>
+    <details><summary>Psicólogo e fisioterapeuta podem ser MEI?</summary><p>Não. Profissões regulamentadas como essas ficam fora do MEI. Com CNPJ, o caminho é a microempresa, que pode optar pelo Simples Nacional. Nesse caso, o Fator R define a tabela: com folha e pró-labore de pelo menos 28% do faturamento, vale o Anexo III, que começa em 6%. Abaixo disso, vale o Anexo V, que começa em 15,5%.</p></details>
+    <details><summary>Qual é o limite de faturamento do MEI?</summary><p>Em 2026, são R$ 81 mil no ano. Para 2027, a Lei Complementar 238/2026 aumenta o limite para R$ 110 mil. No ano da abertura, o valor é proporcional aos meses de atividade.</p></details>
+    <details><summary>Passei do limite do MEI em 2026. E agora?</summary><p>Há uma regra de transição para 2027, e ela muda conforme o valor: até R$ 97.200, entre R$ 97.200 e R$ 110 mil, e acima de R$ 110 mil. A transição não perdoa imposto que já seja devido. Me envie o total faturado no ano para eu olhar o seu caso.</p></details>
+    <details><summary>Quanto custa?</summary><p>Depende do serviço, do faturamento e de haver ou não funcionários. Depois de uma primeira conversa, envio a proposta com o que está incluído.</p></details>
+    <details><summary>Você atende fora de Fortaleza?</summary><p>Sim. O atendimento é online, com documentos enviados pela internet, reuniões por vídeo e suporte pelo WhatsApp.</p></details>
+  </div>
+</div></section>
 
-<style>
-.faq{max-width:840px;margin-inline:auto;display:grid;gap:12px}
-.faq details{border:1px solid var(--linha);border-radius:12px}
-.faq details[open]{border-color:var(--cobre)}
-.faq summary{cursor:pointer;list-style:none;padding:18px 56px 18px 22px;font-weight:700;color:var(--marinho);position:relative}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";position:absolute;right:22px;top:50%;transform:translateY(-50%);font-size:1.5rem;font-weight:500;color:var(--cobre-txt)}
-.faq details[open] summary::after{content:"–"}
-.faq details p{color:var(--texto-2);padding:0 22px 20px;max-width:70ch}
-</style>
-  <section class="block" id="duvidas">
-    <div class="wrap">
-      <div class="head center"><h2>Perguntas frequentes</h2></div>
-      <div class="faq">
-        <details open><summary>Vale a pena abrir CNPJ ou continuar como autônomo?</summary><p>Depende de quanto você recebe, das despesas que pode deduzir no livro-caixa e de quem são seus clientes. Como pessoa física, o imposto vai pelo carnê-leão, com a tabela progressiva. Com CNPJ, entram o Simples Nacional, o INSS sobre o pró-labore e o custo da contabilidade. Faço essa conta com os seus números antes de você decidir.</p></details>
-        <details><summary>Psicólogo e fisioterapeuta podem ser MEI?</summary><p>Não. Profissões regulamentadas como essas ficam fora do MEI. O caminho com CNPJ é a microempresa, que pode optar pelo Simples Nacional. Nesse caso, o Fator R define a tabela: com folha e pró-labore de pelo menos 28% do faturamento, a empresa é tributada pelo Anexo III, que começa em 6%. Abaixo disso, vai para o Anexo V, que começa em 15,5%.</p></details>
-        <details><summary>Qual é o limite de faturamento do MEI?</summary><p>Em 2026, são R$ 81 mil no ano. Para 2027, a Lei Complementar 238/2026 aumenta o limite para R$ 110 mil. No ano da abertura, o valor é proporcional aos meses de atividade.</p></details>
-        <details><summary>Passei do limite do MEI em 2026. E agora?</summary><p>Depende do valor. Há uma regra de transição para 2027, com tratamento diferente para quem passou até 20% (R$ 97.200), para quem ficou entre R$ 97.200 e R$ 110 mil e para quem passou de R$ 110 mil. A transição não perdoa imposto que já seja devido, então o ideal é analisar o seu caso em janeiro.</p></details>
-        <details><summary>Você atende fora de Fortaleza?</summary><p>Sim. O atendimento é digital, com envio de documentos pela internet, reuniões online e suporte pelo WhatsApp.</p></details>
-      </div>
-    </div>
-  </section>
-
-<style>
-.contact{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:48px;align-items:start}
-.cinfo{display:grid;gap:22px}
-.cinfo>p{color:var(--texto-2)}
-.citem{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;align-items:center}
-.citem small{display:block;font-size:.86rem;color:var(--texto-2)}
-.citem b{font-size:1.06rem;color:var(--marinho);user-select:all}
-form.cf{background:#fff;border:1px solid var(--linha);border-radius:16px;padding:32px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;box-shadow:0 24px 48px -32px rgba(7,24,56,.35)}
-form.cf h3,form.cf .full,form.cf .note,form.cf .btn{grid-column:1/-1}
-form.cf h3{font-size:1.25rem}
-form.cf label{display:grid;gap:6px;font-size:.9rem;font-weight:600}
-form.cf :is(input,select,textarea){font:400 1rem/1.4 var(--f);min-height:48px;padding:11px 14px;border:1.5px solid #C3CCDD;border-radius:8px;background:#fff;color:var(--texto);width:100%}
-form.cf textarea{min-height:110px;resize:vertical}
-form.cf .note{font-size:.87rem;color:var(--texto-2)}
-@media (max-width:920px){.contact{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:520px){form.cf{grid-template-columns:minmax(0,1fr);padding:22px}}
-</style>
-  <section class="block alt" id="contato">
-    <div class="wrap contact">
-      <div class="cinfo">
-        <h2>Fale comigo</h2>
-        <p>Preencha o formulário e a mensagem abre pronta no WhatsApp. Se preferir, fale direto pelos canais abaixo.</p>
-        <div class="citem"><span class="ibox"><svg aria-hidden="true"><use href="#i-wa"/></svg></span><div><small>WhatsApp</small><b>(85) 98871-6021</b></div></div>
-        <div class="citem"><span class="ibox"><svg aria-hidden="true"><use href="#i-ig"/></svg></span><div><small>Instagram</small><b>@robertocontador_</b></div></div>
-        <div class="citem"><span class="ibox"><svg aria-hidden="true"><use href="#i-monitor"/></svg></span><div><small>Atendimento</small><b>Online, para todo o Brasil</b></div></div>
-      </div>
-      <form class="cf" id="cf" novalidate>
-        <h3>Conte o que você precisa</h3>
-        <label for="f-nome">Nome<input id="f-nome" autocomplete="name" placeholder="Seu nome"></label>
-        <label for="f-ativ">Profissão ou atividade<input id="f-ativ" placeholder="Ex.: psicóloga, salão de beleza"></label>
-        <label for="f-sit">Situação atual<select id="f-sit"><option>Sou autônomo, sem CNPJ</option><option>Sou MEI</option><option>Tenho microempresa (ME)</option><option>Vou começar agora</option></select></label>
-        <label for="f-ass">Assunto<select id="f-ass"><option>Abrir CNPJ</option><option>Planos para MEI</option><option>Contabilidade mensal</option><option>Folha de pagamento</option><option>Comparar autônomo e CNPJ</option><option>Regularizar ou dar baixa</option><option>Outro assunto</option></select></label>
-        <label for="f-msg" class="full">Mensagem (opcional)<textarea id="f-msg" placeholder="Conte um pouco sobre o seu caso"></textarea></label>
-        <a class="btn" id="f-send" href="https://wa.me/5585988716021" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Enviar pelo WhatsApp</a>
-        <p class="note">O site não guarda seus dados: eles vão só na mensagem que você envia.</p>
-      </form>
-    </div>
-  </section>
+<section class="b ct" id="contato"><div class="w"><div class="cx">
+  <div><h2>Vamos resolver a sua contabilidade?</h2><p>Me conte o que você faz e do que precisa. A mensagem abre pronta no WhatsApp.</p>
+    <dl><div><svg class="i" aria-hidden="true"><use href="#wa"/></svg><span><dt>WhatsApp e telefone</dt><dd>(85) 98871-6021</dd></span></div><div><svg class="i" aria-hidden="true"><use href="#ig"/></svg><span><dt>Instagram</dt><dd>@robertocontador_</dd></span></div><div><svg class="i" aria-hidden="true"><use href="#pin"/></svg><span><dt>Atendimento</dt><dd>Fortaleza (CE) e online</dd></span></div></dl></div>
+  <form id="cf" novalidate>
+    <label for="f-nome">Seu nome<input id="f-nome" autocomplete="name"></label>
+    <label for="f-ativ">O que você faz<input id="f-ativ" placeholder="Ex.: psicóloga, barbeiro"></label>
+    <label for="f-sit">Situação hoje<select id="f-sit"><option>Autônomo, sem CNPJ</option><option>MEI</option><option>Microempresa</option><option>Ainda vou começar</option></select></label>
+    <label for="f-msg">Do que você precisa<textarea id="f-msg"></textarea></label>
+    <a class="bt" id="f-send" href="https://wa.me/5585988716021" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Enviar pelo WhatsApp</a>
+    <small>O site não guarda o que você escreve. Veja a <a href="privacidade.html">política de privacidade</a>.</small>
+  </form>
+</div></div></section>
 </main>
 
-<style>
-footer{background:var(--marinho);color:var(--claro-2);font-size:.94rem}
-footer .cols{display:grid;grid-template-columns:1.5fr .9fr 1.1fr 1.2fr;gap:36px;padding-block:56px 40px}
-footer h4{color:#fff;font-size:.97rem;font-weight:700;margin:0 0 12px}
-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
-footer li a{display:inline-block;padding-block:4px;text-decoration:none}
-footer a:hover{color:#fff}
-footer .brand b{color:#fff}footer .brand small{color:var(--cobre-claro)}
-footer .sobre-f{margin-top:16px;max-width:36ch}
-footer .legal{border-top:1px solid var(--linha-esc);padding-block:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;font-size:.87rem}
-.wa-float{position:fixed;right:calc(20px + env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:8;width:58px;height:58px;border-radius:50%;background:#1FA855;color:#fff;display:grid;place-items:center;box-shadow:0 10px 24px -8px rgba(0,0,0,.5)}
-.wa-float svg{width:30px;height:30px}
-@media (max-width:900px){footer .cols{grid-template-columns:repeat(2,minmax(0,1fr))}footer .legal{padding-bottom:96px}}
-@media (max-width:560px){footer .cols{grid-template-columns:minmax(0,1fr)}}
-</style>
-<footer>
-  <div class="wrap cols">
-    <div>
-      <a class="brand" href="#inicio" aria-label="Roberto Brandão Contador, voltar ao início"><img src="logo-claro.svg" alt="" width="66" height="38"><span><b>Roberto Brandão Contador</b><small>RB Soluções Contábeis</small></span></a>
-      <p class="sobre-f">Contabilidade para autônomos, profissionais liberais, MEI e pequenas empresas.</p>
-    </div>
-    <div><h4>Navegação</h4><ul><li><a href="#sobre">Sobre mim</a></li><li><a href="#planos">Planos para MEI</a></li><li><a href="#duvidas">Perguntas frequentes</a></li><li><a href="#contato">Contato</a></li></ul></div>
-    <div><h4>Serviços</h4><ul><li><a href="#servicos">Abertura de CNPJ</a></li><li><a href="#servicos">Contabilidade e Simples</a></li><li><a href="#servicos">Departamento pessoal</a></li><li><a href="#servicos">Planejamento tributário</a></li></ul></div>
-    <div><h4>Contato</h4><ul><li><a href="https://wa.me/5585988716021" target="_blank" rel="noopener">WhatsApp: (85) 98871-6021</a></li><li><a href="https://www.instagram.com/robertocontador_/" target="_blank" rel="noopener">Instagram: @robertocontador_</a></li><li>Fortaleza, Ceará</li></ul></div>
-  </div>
-  <div class="wrap legal">
-    <span>© <span id="ano">2026</span> Roberto Brandão Contador · RB Soluções Contábeis</span>
-    <span>CRC/CE 30161/O-7</span>
-  </div>
-</footer>
-
-<a class="wa-float" href="https://wa.me/5585988716021?text=Ol%C3%A1%2C%20Roberto%21%20Vim%20pelo%20seu%20site." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
-
-<script>
-{
-  const WA='https://wa.me/5585988716021?text=', $=id=>document.getElementById(id);
-  $('ano').textContent=new Date().getFullYear();
-
-  /* Links de orçamento e listas dos planos */
-  document.querySelectorAll('a[data-s]').forEach(a=>{
-    a.href=WA+encodeURIComponent('Olá, Roberto! Vim pelo seu site e quero informações sobre '+a.dataset.s+'.');
-    a.target='_blank'; a.rel='noopener';
-  });
-  document.querySelectorAll('ul[data-i]').forEach(u=>{
-    u.innerHTML=u.dataset.i.split('|').map(t=>'<li><svg aria-hidden="true"><use href="#i-check"/></svg><span>'+t+'</span></li>').join('');
-  });
-
-  /* Dias sem expediente bancário: fim de semana, feriados nacionais, Carnaval, Sexta-feira Santa, Corpus Christi e 31/12 */
-  const soma=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);
-  const pascoa=a=>{const b=a%19,c=Math.floor(a/100),e=a%100,f=Math.floor(c/4),g=c%4,h=Math.floor((c+8)/25),i=Math.floor((c-h+1)/3),j=(19*b+c-f-i+15)%30,k=Math.floor(e/4),l=e%4,m=(32+2*g+2*k-j-l)%7,n=Math.floor((b+11*j+22*m)/451),o=j+m-7*n+114;return new Date(a,Math.floor(o/31)-1,o%31+1)};
-  const fixos=['1-1','4-21','5-1','9-7','10-12','11-2','11-15','11-20','12-25','12-31'];
-  const util=d=>{
-    if(d.getDay()%6===0||fixos.includes((d.getMonth()+1)+'-'+d.getDate()))return false;
-    const p=pascoa(d.getFullYear());
-    return ![-48,-47,-2,60].some(n=>soma(p,n).getTime()===d.getTime());
-  };
-  const ajusta=(d,passo)=>{while(passo&&!util(d))d=soma(d,passo);return d};
-  const agora=new Date(), hoje=new Date(agora.getFullYear(),agora.getMonth(),agora.getDate());
-  const A=hoje.getFullYear(), M=hoje.getMonth();
-  const proximo=f=>{for(let k=0;k<3;k++){const d=f(k);if(d>=hoje)return d}};
-  const mensal=(dia,passo)=>proximo(k=>ajusta(new Date(A,M+k,dia),passo));
-  const anual=(mes,dia)=>proximo(k=>new Date(A+k,mes,dia));
-  const itens=[
-    ['INSS do autônomo','Quem recolhe por conta própria',mensal(15,1)],
-    ['DAS do MEI e do Simples Nacional','Referente ao mês anterior',mensal(20,1)],
-    ['FGTS Digital','Para quem tem empregado',mensal(20,-1)],
-    ['Carnê-leão','Recebimentos de pessoa física no mês anterior',proximo(k=>ajusta(new Date(A,M+k+1,0),-1))],
-    ['DEFIS','Declaração anual da empresa do Simples',anual(2,31)],
-    ['DASN-SIMEI','Declaração anual do MEI',anual(4,31)]
-  ].sort((a,b)=>a[2]-b[2]).slice(0,5);
-  const mes=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
-  $('agenda').innerHTML=itens.map(([n,o,d])=>{
-    const q=Math.round((d-hoje)/864e5), quando=q===0?'hoje':q===1?'amanhã':'em '+q+' dias';
-    return '<li><time datetime="'+d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')+'"><b>'+d.getDate()+'</b>'+mes[d.getMonth()]+'</time><div><strong>'+n+'</strong><small>'+o+'</small></div><em>'+quando+'</em></li>';
-  }).join('');
-
-  /* Formulário: monta a mensagem do WhatsApp */
-  const campos=['f-nome','f-ativ','f-sit','f-ass','f-msg'], v=id=>$(id).value.trim();
-  const montar=()=>{
-    const l=['Olá, Roberto! Vim pelo seu site.'];
-    if(v('f-nome'))l.push('Nome: '+v('f-nome'));
-    if(v('f-ativ'))l.push('Atividade: '+v('f-ativ'));
-    l.push('Situação: '+v('f-sit'),'Assunto: '+v('f-ass'));
-    if(v('f-msg'))l.push('Mensagem: '+v('f-msg'));
-    $('f-send').href=WA+encodeURIComponent(l.join('\n'));
-  };
-  campos.forEach(id=>{$(id).addEventListener('input',montar);$(id).addEventListener('change',montar)});
-  $('cf').addEventListener('submit',e=>e.preventDefault());
-  montar();
-}
-</script>
+<footer><div class="w">
+  <div><a class="marca" href="#conteudo" aria-label="Voltar ao início"><img src="logo-claro.svg" alt="" width="64" height="37"><span><b>Roberto Brandão Contador</b><small>RB Soluções Contábeis</small></span></a><p>Contabilidade digital para autônomos, profissionais liberais, MEI e pequenas empresas.</p></div>
+  <div><h4>Site</h4><ul><li><a href="#online">Como atendo</a></li><li><a href="#planos">Planos MEI</a></li><li><a href="#sobre">Sobre mim</a></li><li><a href="#duvidas">Dúvidas</a></li></ul></div>
+  <div><h4>Serviços</h4><ul><li><a href="#servicos">Abertura de CNPJ</a></li><li><a href="#servicos">Simples Nacional</a></li><li><a href="#servicos">Departamento pessoal</a></li><li><a href="#servicos">Regularização</a></li></ul></div>
+  <div><h4>Contato</h4><ul><li><a data-z="">WhatsApp (85) 98871-6021</a></li><li><a href="https://www.instagram.com/robertocontador_/" target="_blank" rel="noopener">@robertocontador_</a></li><li>Fortaleza, Ceará</li></ul></div>
+  <p class="fim"><span>© <span id="ano">2026</span> Roberto Brandão Contador · CRC/CE 30161/O-7</span><a href="privacidade.html">Privacidade</a></p>
+</div></footer>
+<a class="zap" data-z="" aria-label="Conversar no WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a>
+<script src="site.js"></script>
 </body>
 </html>
