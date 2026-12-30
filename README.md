@@ -1,4 +1,4 @@
-# Site da RB Soluções Contábeis
+# Site de Roberto Brandão Contador (RB Soluções Contábeis)
 
 Site institucional estático, publicado pelo GitHub Pages em https://robertobrandao566.github.io/rb-solucoes-contabeis/
 
