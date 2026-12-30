@@ -4,4 +4,4 @@ Site institucional estático, publicado pelo GitHub Pages em https://robertobran
 
 - `index.html` e `privacidade.html`: páginas
 - `estilo.css`, `site.js`, `fontes/`: visual, abas, vencimentos e links do WhatsApp
-- `roberto-brandao-contador.webp`, `logo.svg`, `logo-claro.svg`, `favicon.svg`, `icon-180.png`, `compartilhar.png`: foto e marca
+- `roberto-brandao.webp`, `logo.svg`, `logo-claro.svg`, `favicon.svg`, `icon-180.png`, `compartilhar.png`: foto e marca
