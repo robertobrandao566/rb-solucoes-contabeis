@@ -1,0 +1,48 @@
+/* Cores: branco, azul-marinho da camisa e da marca, madeira da estante e o verde claro da parede da foto. */
+@font-face{font-family:"Hanken Grotesk";src:url(fontes/hanken-grotesk.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Playfair Display";src:url(fontes/playfair-display-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--azul:#0F1B3D;--texto:#2A3348;--suave:#566076;--madeira:#8A5130;--verde:#E8EDE6;--linha:#D5DAD6;--branco:#fff;--zap:#17693A;
+  --f:"Hanken Grotesk","Segoe UI",system-ui,sans-serif;--n:"Playfair Display",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:var(--branco);color:var(--texto);font:400 1.0625rem/1.65 var(--f);color-scheme:light;overflow-x:clip}
+.w{max-width:1120px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}
+ul,ol{list-style:none}
+h2{font:600 clamp(1.75rem,3.2vw,2.35rem)/1.18 var(--f);letter-spacing:-.02em;color:var(--azul);text-wrap:balance}
+h3{font:600 1.15rem/1.35 var(--f);color:var(--azul)}
+a{color:var(--madeira);text-underline-offset:3px}
+a:hover{color:var(--azul)}
+:focus-visible{outline:3px solid var(--madeira);outline-offset:3px}
+.pular{position:absolute;left:-9999px}
+.pular:focus{left:12px;top:12px;z-index:9;background:#fff;padding:10px 16px}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 24px;background:var(--zap);color:#fff;font-weight:600;line-height:1.25;text-decoration:none;border-radius:4px}
+.bt:hover{background:#0F4F2A;color:#fff}
+.bloco{padding-block:clamp(64px,8vw,104px)}
+.intro{max-width:46rem;margin-top:14px;color:var(--suave)}
+.falta{background:#FFF3BF;color:#5A4300;padding:2px 8px}
+[hidden]{display:none!important}
+
+/* topo */
+.topo{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--linha);padding-top:env(safe-area-inset-top,0px)}
+.topo .w{display:flex;align-items:center;gap:28px;padding-block:12px}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--azul);margin-right:auto}
+.marca img{width:60px;height:35px;flex:none}
+.marca b{display:block;font:700 1.16rem/1.15 var(--n);white-space:nowrap}
+.marca small{display:block;font-size:.8rem;line-height:1.3;color:var(--madeira)}
+.topo nav{display:flex;gap:24px}
+.topo nav a{color:var(--texto);text-decoration:none;font-size:1rem;padding-block:8px;white-space:nowrap}
+.topo nav a:hover{text-decoration:underline;text-decoration-color:var(--madeira);text-decoration-thickness:2px}
+.topo .bt{min-height:44px;padding:8px 18px}
+@media (max-width:900px){.topo .w{flex-wrap:wrap;gap:4px 12px;padding-block:10px 4px}.topo nav{order:3;width:100%;justify-content:space-between;gap:10px}.topo nav a{font-size:.95rem;padding-block:9px}html{scroll-padding-top:118px}}
+@media (max-width:460px){.marca{gap:9px}.marca img{width:48px;height:28px}.marca b{white-space:normal;font-size:1.02rem;max-width:9.5em}.marca small{display:none}.topo .bt{padding:8px 14px;font-size:.97rem}}
+
+footer{border-top:1px solid var(--linha);padding-block:44px calc(44px + env(safe-area-inset-bottom,0px));font-size:1rem}
+footer .w{display:grid;grid-template-columns:1.3fr 1fr auto;gap:32px 48px;align-items:start}
+footer p+p{margin-top:6px}
+footer li{margin-bottom:4px}
+footer li a{display:inline-block;padding-block:4px}
+footer .fim{grid-column:1/-1;color:var(--suave);font-size:.93rem}
+@media (max-width:760px){footer .w{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.topo{position:static}}
