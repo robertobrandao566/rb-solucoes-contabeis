@@ -42,6 +42,39 @@
   $('agenda').innerHTML=itens.map(([n,o,d])=>'<li><time datetime="'+d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate())+'">'+d.getDate()+' '+mes[d.getMonth()]+'</time>'+n+'</li>').join('');
   }
 
+  /* Calculadoras: tudo no aparelho de quem usa */
+  const num=t=>{t=String(t).replace(/[^\d.,]/g,'');if(t.includes(','))t=t.replace(/\./g,'').replace(',','.');else if(/^\d{1,3}(\.\d{3})+$/.test(t))t=t.replace(/\./g,'');return t===''||isNaN(t)?null:+t};
+  const rs=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:v%1?2:0,minimumFractionDigits:v%1?2:0});
+  const pc=v=>(v*100).toLocaleString('pt-BR',{maximumFractionDigits:1})+'%';
+  const milhar=e=>{const v=num(e.target.value);if(v!==null)e.target.value=v.toLocaleString('pt-BR',{maximumFractionDigits:2})};
+  if($('m-val')){
+    const H=new Date(), ano=H.getFullYear(), cheio=ano<2027?81000:ano===2027?110000:140000; /* LC 238/2026 */
+    const nomes=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+    $('m-ano').textContent=ano;
+    $('m-ini').innerHTML='<option value="0">Antes de '+ano+'</option>'+nomes.slice(0,H.getMonth()+1).map((n,i)=>'<option value="'+i+'">'+n[0].toUpperCase()+n.slice(1)+' de '+ano+'</option>').join('');
+    const mei=()=>{
+      const lim=Math.round(cheio/12*(12-$('m-ini').value)), v=num($('m-val').value), r=$('m-res');
+      if(v===null){r.innerHTML='<strong>'+rs(lim)+'</strong><p>é o seu limite em '+ano+'. Digite quanto já faturou.</p>';return}
+      const p=v/lim, falta=lim-v, meses=12-H.getMonth();
+      r.innerHTML='<strong>'+(falta>=0?rs(falta):rs(-falta))+'</strong><p>'+(falta>=0?'ainda cabem no ano, de um limite de '+rs(lim)+(meses>1?'. Dá '+rs(Math.round(falta/meses))+' por mês até dezembro':'')+'.':'acima do limite de '+rs(lim)+(p<=1.2?'. Até 20% acima, a mudança para microempresa vale a partir de janeiro.':'. Acima de 20%, a mudança vale desde o começo do ano ou da abertura. Me chame logo.'))+'</p><div class="ba"><i class="'+(p>1?'r':p>=.8?'a':'')+'" style="width:'+Math.min(100,p*100)+'%"></i></div><p>'+pc(p)+' do limite usado</p>';
+    };
+    $('m-val').addEventListener('input',mei);$('m-ini').addEventListener('change',mei);$('m-val').addEventListener('change',milhar);mei();
+  }
+  if($('r-fat')){
+    const F=[180000,360000,720000,1800000,3600000,4800000];
+    const A6=[2027,2028].includes(new Date().getFullYear())?.1:0; /* LC 214/2025: a 6ª faixa cai 0,1 ponto em 2027 e 2028 */
+    const T={III:[[6,0],[11.2,9360],[13.5,17640],[16,35640],[21,125640],[33-A6,648000]],V:[[15.5,0],[18,4500],[19.5,9900],[20.5,17100],[23,62100],[30.5-A6,540000]]};
+    const aliq=(a,f)=>{const [n,d]=T[a][F.findIndex(x=>f<=x)];return (f*n/100-d)/f};
+    const fr=()=>{
+      const f=num($('r-fat').value), g=num($('r-fol').value), r=$('r-res');
+      if(!f||g===null){r.innerHTML='<strong>28%</strong><p>é o mínimo de folha sobre o faturamento para usar o Anexo III, que tem imposto menor.</p>';return}
+      if(f>4800000){r.innerHTML='<p>Acima de R$ 4,8 milhões por ano a empresa não fica no Simples Nacional.</p>';return}
+      const x=g/f, min=Math.round(f*28)/100, ok=g>=min;
+      r.innerHTML='<strong>'+pc(x)+'</strong><p>'+(ok?'Você está no <b>Anexo III</b>, com alíquota de cerca de <b>'+pc(aliq('III',f))+'</b>. No Anexo V seria '+pc(aliq('V',f))+'.':'Você está no <b>Anexo V</b>, com alíquota de cerca de <b>'+pc(aliq('V',f))+'</b>. Para ir ao Anexo III ('+pc(aliq('III',f))+'), faltam '+rs(Math.ceil(min-g))+' de folha em 12 meses. Antes de mudar o pró-labore, é preciso somar o INSS e o IR dele.')+'</p>';
+    };
+    ['r-fat','r-fol'].forEach(k=>{$(k).addEventListener('input',fr);$(k).addEventListener('change',milhar)});fr();
+  }
+
   /* Formulário: monta a mensagem, sem guardar nada */
   if($('cf')){
     const campos=['f-nome','f-ativ','f-sit','f-msg'], v=id=>$(id).value.trim();
