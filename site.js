@@ -2,7 +2,7 @@
   const WA='https://wa.me/5585988716021?text=', $=id=>document.getElementById(id);
   $('ano').textContent=new Date().getFullYear();
   const zap=raiz=>raiz.querySelectorAll('a[data-z]').forEach(a=>{
-    a.href=WA+encodeURIComponent('Olá, Roberto! Vim pelo seu site. '+a.dataset.z); a.target='_blank'; a.rel='noopener';
+    a.href=WA+encodeURIComponent('Olá! Vim pelo site da RB Soluções Contábeis. '+a.dataset.z); a.target='_blank'; a.rel='noopener';
   });
 
   zap(document);
@@ -56,7 +56,7 @@
       const lim=Math.round(cheio/12*(12-$('m-ini').value)), v=num($('m-val').value), r=$('m-res');
       if(v===null){r.innerHTML='<strong>'+rs(lim)+'</strong><p>é o seu limite em '+ano+'. Digite quanto já faturou.</p>';return}
       const p=v/lim, falta=lim-v, meses=12-H.getMonth();
-      r.innerHTML='<strong>'+(falta>=0?rs(falta):rs(-falta))+'</strong><p>'+(falta>=0?'ainda cabem no ano, de um limite de '+rs(lim)+(meses>1?'. Dá '+rs(Math.round(falta/meses))+' por mês até dezembro':'')+'.':'acima do limite de '+rs(lim)+(p<=1.2?'. Até 20% acima, a mudança para microempresa vale a partir de janeiro.':'. Acima de 20%, a mudança vale desde o começo do ano ou da abertura. Me chame logo.'))+'</p><div class="ba"><i class="'+(p>1?'r':p>=.8?'a':'')+'" style="width:'+Math.min(100,p*100)+'%"></i></div><p>'+pc(p)+' do limite usado</p>';
+      r.innerHTML='<strong>'+(falta>=0?rs(falta):rs(-falta))+'</strong><p>'+(falta>=0?'ainda cabem no ano, de um limite de '+rs(lim)+(meses>1?'. Dá '+rs(Math.round(falta/meses))+' por mês até dezembro':'')+'.':'acima do limite de '+rs(lim)+(p<=1.2?'. Até 20% acima, a mudança para microempresa vale a partir de janeiro.':'. Acima de 20%, a mudança vale desde o começo do ano ou da abertura. Fale com a gente logo.'))+'</p><div class="ba"><i class="'+(p>1?'r':p>=.8?'a':'')+'" style="width:'+Math.min(100,p*100)+'%"></i></div><p>'+pc(p)+' do limite usado</p>';
     };
     $('m-val').addEventListener('input',mei);$('m-ini').addEventListener('change',mei);$('m-val').addEventListener('change',milhar);mei();
   }
@@ -79,7 +79,7 @@
   if($('cf')){
     const campos=['f-nome','f-ativ','f-sit','f-msg'], v=id=>$(id).value.trim();
     const montar=()=>{
-      const l=['Olá, Roberto! Vim pelo seu site.'];
+      const l=['Olá! Vim pelo site da RB Soluções Contábeis.'];
       if(v('f-nome'))l.push('Nome: '+v('f-nome'));
       if(v('f-ativ'))l.push('O que faço: '+v('f-ativ'));
       l.push('Situação: '+v('f-sit'));
