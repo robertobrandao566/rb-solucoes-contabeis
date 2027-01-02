@@ -5,21 +5,17 @@
     a.href=WA+encodeURIComponent('Olá, Roberto! Vim pelo seu site. '+a.dataset.z); a.target='_blank'; a.rel='noopener';
   });
 
-  document.querySelectorAll('ul[data-i]').forEach(u=>{
-    u.innerHTML=u.dataset.i.split('|').map(t=>'<li><svg aria-hidden="true"><use href="#ok"/></svg><span>'+t+'</span></li>').join('');
-  });
-
   /* Abas: passo a passo por situação */
   const abas=document.querySelector('.abas');
   if(abas){
     const S=[
-      ['Abrir CNPJ','Quero abrir meu CNPJ.','Começar a abertura',[['Você me conta o que faz','Atividade, cidade e quanto pretende faturar. Por mensagem ou vídeo.'],['Eu indico o caminho','MEI ou microempresa, com a atividade e o regime de tributação explicados.'],['Cuido do registro','Encaminho o processo e as inscrições que o seu caso pedir, e aviso você a cada etapa.']]],
-      ['Sair do MEI','Sou MEI e preciso passar para microempresa.','Avaliar a minha mudança',[['Somo o seu faturamento','Vejo quanto você já faturou no ano e se há mudança obrigatória.'],['Mostro o que muda','Impostos, notas fiscais, contabilidade e custos da microempresa.'],['Faço a transição','Comunico o desenquadramento, ajusto o cadastro e assumo a rotina mensal.']]],
-      ['Contratar','Quero registrar um funcionário.','Planejar a contratação',[['Calculo o custo da vaga','Salário, FGTS, INSS, férias e 13º, antes de você fechar com a pessoa.'],['Registro o funcionário','Documentos, contrato e envio ao eSocial antes do primeiro dia.'],['Cuido da folha','Holerite, guias, férias e o que mais surgir no mês a mês.']]],
-      ['Regularizar','Preciso regularizar meu CNPJ.','Ver as minhas pendências',[['Levanto as pendências','Guias em aberto, declarações que faltam e a situação do CNPJ.'],['Apresento as opções','Pagar, parcelar, atualizar os dados ou encerrar, com o custo de cada uma.'],['Resolvo com você','Envio as declarações, emito as guias e acompanho até a situação ficar regular.']]]
+      ['Abrir CNPJ','Quero abrir meu CNPJ.','Quero abrir meu CNPJ',[['Você me conta o que faz','Atividade, cidade e quanto pretende faturar. Por mensagem ou vídeo.'],['Eu indico o caminho','MEI ou microempresa, com a atividade e o regime de tributação explicados.'],['Cuido do registro','Encaminho o processo e as inscrições que o seu caso pedir, e aviso você a cada etapa.']]],
+      ['Sair do MEI','Sou MEI e preciso passar para microempresa.','Quero avaliar a mudança',[['Somo o seu faturamento','Vejo quanto você já faturou no ano e se há mudança obrigatória.'],['Mostro o que muda','Impostos, notas fiscais, contabilidade e custos da microempresa.'],['Faço a transição','Comunico o desenquadramento, ajusto o cadastro e assumo a rotina mensal.']]],
+      ['Contratar','Quero registrar um funcionário.','Quero contratar',[['Calculo o custo da vaga','Salário, FGTS, INSS, férias e 13º, antes de você fechar com a pessoa.'],['Registro o funcionário','Documentos, contrato e envio ao eSocial antes do primeiro dia.'],['Cuido da folha','Holerite, guias, férias e o que mais surgir no mês a mês.']]],
+      ['Regularizar','Preciso regularizar meu CNPJ.','Quero regularizar',[['Levanto as pendências','Guias em aberto, declarações que faltam e a situação do CNPJ.'],['Apresento as opções','Pagar, parcelar, atualizar os dados ou encerrar, com o custo de cada uma.'],['Resolvo com você','Envio as declarações, emito as guias e acompanho até a situação ficar regular.']]]
     ];
     abas.innerHTML=S.map((s,i)=>'<button type="button" role="tab" id="t'+i+'" aria-controls="p'+i+'">'+s[0]+'</button>').join('');
-    $('pns').innerHTML=S.map((s,i)=>'<div class="pn" role="tabpanel" id="p'+i+'" aria-labelledby="t'+i+'"><ol>'+s[3].map(x=>'<li><h3>'+x[0]+'</h3><p>'+x[1]+'</p></li>').join('')+'</ol><p class="c"><a class="bt" data-z="'+s[1]+'">'+s[2]+'</a></p></div>').join('');
+    $('pns').innerHTML=S.map((s,i)=>'<div class="pn" role="tabpanel" id="p'+i+'" aria-labelledby="t'+i+'"><ol>'+s[3].map(x=>'<li><h3>'+x[0]+'</h3><p>'+x[1]+'</p></li>').join('')+'</ol><p><a class="bt" data-z="'+s[1]+'">'+s[2]+'</a></p></div>').join('');
     const B=[...abas.children], abre=n=>B.forEach((b,i)=>{b.setAttribute('aria-selected',i===n);b.tabIndex=i===n?0:-1;$('p'+i).hidden=i!==n});
     B.forEach((b,i)=>{
       b.addEventListener('click',()=>abre(i));
@@ -61,7 +57,7 @@
     ['DASN-SIMEI','Declaração anual do MEI',anual(4,31)]
   ].sort((a,b)=>a[2]-b[2]).slice(0,4);
   const mes=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'], z=n=>String(n).padStart(2,'0');
-  $('agenda').innerHTML=itens.map(([n,o,d])=>'<li><time datetime="'+d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate())+'">'+d.getDate()+' '+mes[d.getMonth()]+'</time>'+n+'</li>').join('');
+  $('agenda').innerHTML=itens.map(([n,o,d])=>'<li><time datetime="'+d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate())+'">'+d.getDate()+' '+mes[d.getMonth()]+'</time><div><b>'+n+'</b><span>'+o+'</span></div></li>').join('');
   }
 
   /* Formulário: monta a mensagem, sem guardar nada */
