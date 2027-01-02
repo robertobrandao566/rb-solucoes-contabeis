@@ -39,7 +39,7 @@ svg{flex:none}[hidden]{display:none!important}
  .menu li+li{border-top:1px solid var(--linha)}.menu a{display:block;padding:13px 16px;text-decoration:none;color:var(--texto)}.menu a:hover{background:#F3F4F7}
  .topo .w{gap:10px}}
 @media (max-width:620px){.topo .bt,.topo .cli{display:none}}
-@media (max-width:520px){.marca img{width:52px;height:30px}.marca{gap:10px}.marca b{font-size:min(4.5vw,1.08rem)}.fita .ig,.fita .crc{display:none}}
+@media (max-width:520px){.marca img{width:52px;height:30px}.marca{gap:10px}.marca b{font-size:1.08rem}.marca small{font-size:min(3.3vw,.8rem);white-space:nowrap}.fita .ig,.fita .crc{display:none}}
 
 footer{background:#0C1122;color:var(--claro);font-size:.98rem}
 footer .w{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:36px;padding-block:56px calc(28px + env(safe-area-inset-bottom,0px))}
